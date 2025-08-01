@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="d8267aea-e17a-42ba-b701-4758442b2c8e" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 7
+}</component>
+  <component name="ProjectId" id="2yfhNMx97d5zoQM5Fg4vuD0pQ8h" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Python.bulk_predict.executor": "Run",
+    "Python.evaluate_ensemble.executor": "Run",
+    "Python.extract_features.executor": "Run",
+    "Python.filter_images.executor": "Run",
+    "Python.filter_images_bulk.executor": "Run",
+    "Python.label.executor": "Run",
+    "Python.label_encoders.executor": "Run",
+    "Python.new.executor": "Run",
+    "Python.new_predict.executor": "Run",
+    "Python.new_svm.executor": "Run",
+    "Python.nothing.executor": "Run",
+    "Python.predict.executor": "Run",
+    "Python.predict_emotion.executor": "Run",
+    "Python.predict_ensemble.executor": "Run",
+    "Python.preprocess.executor": "Run",
+    "Python.preprocess_image.executor": "Run",
+    "Python.test.executor": "Run",
+    "Python.train_cnn.executor": "Run",
+    "Python.train_svm.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "last_opened_file_path": "C:/Users/USER/Downloads/Model_/Model_"
+  }
+}]]></component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-0509580d9d50-746f403e7f0c-com.jetbrains.pycharm.community.sharedIndexes.bundled-PC-241.14494.241" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="d8267aea-e17a-42ba-b701-4758442b2c8e" name="Changes" comment="" />
+      <created>1750231497060</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1750231497060</updated>
+    </task>
+    <servers />
+  </component>
+</project>
